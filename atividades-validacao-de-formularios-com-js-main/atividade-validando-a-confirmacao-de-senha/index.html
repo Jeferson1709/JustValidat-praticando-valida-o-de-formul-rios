@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Connect</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Code Connect</h1>
+        <form id="form" class="form">
+            <fieldset class="campo-formulario">
+                <label for="senha">Digite uma senha:</label>
+                <input id="senha" name="senha" type="text" />
+                <span class="mensagem-erro"></span>
+            </fieldset>
+            <fieldset class="campo-formulario">
+                <label for="confirmacao">Confirme sua senha:</label>
+                <input id="confirmacao" name="confirmacao" type="text" />
+                <span class="mensagem-erro"></span>
+            </fieldset>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
